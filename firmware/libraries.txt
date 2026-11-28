@@ -1,0 +1,18 @@
+Board package:
+- ESP8266 Arduino Core (NodeMCU ESP-12E / ESP8266)
+
+Libraries:
+- Adafruit GFX Library
+- Adafruit ST7735 and ST7789 Library
+- PZEM004Tv30
+
+Included with the ESP8266 core / Arduino environment:
+- ESP8266WiFi
+- ESP8266WebServer
+- EEPROM
+- SoftwareSerial
+- SPI
+- math
+- pgmspace
+
+The sketch does not use DHT or buzzer libraries.
