@@ -1,0 +1,17 @@
+# Arduino IDE build output
+build/
+.cache/
+*.o
+*.elf
+*.hex
+*.bin
+*.map
+
+# Local editor settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
