@@ -1272,6 +1272,7 @@ void setup() {
   // Start AP before potentially slow display/sensor initialization.
   initializeWiFi();
   initializeTFT();
+  delay(3333);
   initializeSensors();
 
   // Power-up policy: both active-HIGH relay outputs remain OFF until commanded.
